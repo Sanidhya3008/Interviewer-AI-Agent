@@ -222,30 +222,6 @@ npm run dev
 
 ---
 
-## Recommended Evaluation Scenarios (Assignment-Aligned)
-
-### ✔ **Confused User**
-
-> “I’m not sure what you’re asking.”
-> Tests agent recovery.
-
-### ✔ **Efficient User**
-
-Short crisp responses → fast stage progression.
-
-### ✔ **Chatty User**
-
-Long stories → agent extracts meaning and responds.
-
-### ✔ **Edge Case User**
-
-* Silent input
-* Off-topic
-* Incorrect domain
-  Shows adaptability and robustness.
-
----
-
 ## Design Principles Behind the Framework
 
 ### **1. Agentic Behavior Over Pure Prompting**
@@ -289,4 +265,8 @@ Each tool can be swapped independently.
 
 ## 🎥 Demo Video
 
-* (Add your demo link here once recorded)
+<p align="center">
+  <video src="demo.mp4" controls width="700px">
+    Your browser does not support the video tag.
+  </video>
+</p>
