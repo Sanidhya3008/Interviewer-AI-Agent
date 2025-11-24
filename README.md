@@ -266,8 +266,11 @@ Each tool can be swapped independently.
 ## 🎥 Demo Video
 
 <p align="center">
-  <video src="https://github.com/Sanidhya3008/Interviewer-AI-Agent/blob/main/demo.mp4?raw=true" 
-         controls 
-         width="700">
-  </video>
+  <a href="https://drive.google.com/file/d/1iWwOI-4nGziEGoK-tJpPUDds1OIU3x-C/view?usp=drive_link">
+    <img src="demo.gif" width="700">
+  </a>
+</p>
+
+<p align="center">
+  ▶️ **Click the preview above to watch the full demo video**
 </p>
