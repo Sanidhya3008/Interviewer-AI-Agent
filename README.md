@@ -1,4 +1,4 @@
-# **AI Interview Practice Agent 🎤🤖**
+# **AI Interview Practice Agent**
 
 ## *A Voice-First, Multi-Stage Agentic Interview System Built With Modular Reasoning Pipelines*
 
@@ -266,7 +266,8 @@ Each tool can be swapped independently.
 ## 🎥 Demo Video
 
 <p align="center">
-  <video src="demo.mp4" controls width="700px">
-    Your browser does not support the video tag.
+  <video src="https://github.com/Sanidhya3008/Interviewer-AI-Agent/blob/main/demo.mp4?raw=true" 
+         controls 
+         width="700">
   </video>
 </p>
