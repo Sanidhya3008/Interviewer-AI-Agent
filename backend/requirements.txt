@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+faster-whisper
+python-dotenv
+pydantic
+aiofiles
+requests
+gTTS 
+pydub
+google-generativeai

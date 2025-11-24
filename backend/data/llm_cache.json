@@ -1,0 +1,54 @@
+{
+  "q::cdb9959e845b46500f034de029fd3ac0b51f97bf2b5784ee2bac5119b85a0f6e": {
+    "question": "Beyond the technical aspects, what's one non-coding skill you've found surprisingly valuable in your career as a software engineer?",
+    "type": "behavioral",
+    "ideal_bullets": [
+      "Demonstrates self-awareness beyond code.",
+      "Highlights interpersonal or strategic skills.",
+      "Shows how they contribute to broader team/project success."
+    ]
+  },
+  "followup::9835b27fc3bcfbe3482ec87da328a7c9c8239cb9502617d6aa03a162be798f9a": {
+    "action": "ask_followup",
+    "follow_up": "I'm not sure I understood your answer 'You'. Could you please clarify what non-coding skill you've found surprisingly valuable?",
+    "reason": "The candidate's answer 'You' is unintelligible and provides no information related to the question or the ideal bullets, making it impossible to assess their self-awareness or understanding of non-coding skills."
+  },
+  "followup::26d65f4867c46f4c85112f0e22f8a336778060e9859b6475620ca4428e9c8e32": {
+    "action": "ask_followup",
+    "follow_up": "Could you please share your thoughts on a non-coding skill you've found surprisingly valuable in your career as a software engineer?",
+    "reason": "The candidate has not provided an answer to the initial question, so a re-prompt is necessary to gather their response."
+  },
+  "followup::054536d02e15e79a8d922c592f5a147867077318db251b3e51bf9f0ecb15cef4": {
+    "action": "ask_followup",
+    "follow_up": "Thank you, Samadha. To reiterate the question, beyond the technical aspects, what's one non-coding skill you've found surprisingly valuable in your career as a software engineer?",
+    "reason": "The candidate did not answer the question; instead, they introduced themselves and asked for instructions, indicating they may have misunderstood the prompt or missed the question itself."
+  },
+  "followup::71444de4652742bfff6f1653620f92f4a3fefc48c92bf4cf907ce4e9ded7064c": {
+    "action": "ask_followup",
+    "follow_up": "Thank you for sharing your enthusiasm for the field. To clarify, could you tell me about a specific non-coding skill you've found particularly valuable in your career as a software engineer, and why?",
+    "reason": "The candidate's initial response expressed excitement for the field but did not identify a specific non-coding skill or explain its value, thus completely missing the core of the question."
+  },
+  "q::0cc0d0bde2c92a4d94214849cef0f0850cb8e311ae79a96f9390b194278dad56": {
+    "question": "What initially sparked your interest in software engineering, and what continues to be your favorite aspect of working in the field today?",
+    "type": "behavioral",
+    "ideal_bullets": [
+      "Early inspiration/motivation",
+      "Current passion/enjoyment",
+      "Growth or learning opportunities"
+    ]
+  },
+  "followup::10baaa05807b9595b6403ff586a066900b3de2b791c4408a83d2e0836c18801c": {
+    "action": "ask_followup",
+    "follow_up": "Thanks, Simon. That gives me a good overview of your academic background. Could you share a bit more about your practical experience, such as any internships, personal projects, or key achievements that highlight your skills relevant to a software engineering role?",
+    "reason": "The candidate provided only academic background and CGPA, which is insufficient for a 'brief intro' for a software engineer role; critical details like practical experience, projects, or other relevant achievements are missing from the ideal bullets."
+  },
+  "q::908507c8487acc85d2588a9c6ffc1256a660c76308a0a9d4f9e38296be2c7fac": {
+    "question": "It's interesting to hear about your focus on machine learning and data science; could you share what specifically drew you to these fields and a project that has particularly excited you?",
+    "type": "behavioral",
+    "ideal_bullets": [
+      "Personal motivation for ML/DS",
+      "Specific project example",
+      "Key learning or impact from project"
+    ]
+  }
+}
